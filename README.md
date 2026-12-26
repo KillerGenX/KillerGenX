@@ -1,26 +1,10 @@
 # Teguh Prasetyo
 
-**Founder, [Finako](https://linkedin.com/company/finako-ai) · Enterprise Solution Architect & Applied AI Systems Builder**
+**Founder, [Finako](https://finako.me) · Enterprise Solutions Architect (9+ yrs Cloud, Network & IT Security) · Applied AI Builder**
 
-[Finako (LinkedIn)](https://linkedin.com/company/finako-ai) · [Finako AI (`finako.me`)](https://finako.me) · [Live POS Demo](https://sarapan-kilat-pos.vercel.app)
+[Portfolio & Live Hub (`finako.me`)](https://finako.me) · [LinkedIn](https://www.linkedin.com/in/teguhpraasetyo) · [Finako Page](https://linkedin.com/company/finako-ai) · [Live POS](https://sarapan-kilat-pos.vercel.app)
 
-I design and build grounded multi-agent AI platforms, UU PDP governance proxies, and full-stack operational & financial SaaS engineered for real commercial workflows.
-
----
-
-## Finako — Flagship Product: [Finako AI](https://finako.me)
-
-**Finako** is the independent applied-AI & SaaS venture behind **Finako AI** (`finako.me`), operational SaaS products, and enterprise AI systems.
-
-**Finako AI** is an AI-powered personal financial advisor and smart budgeting platform built with a **Hybrid RAG & CAG architecture** on **Google Vertex AI, Next.js, Supabase, and Google Cloud** — designed so managing money feels as natural as sending a message.
-
-- **Voice-to-Transaction Extraction:** Hold to speak expenses naturally; Google Vertex AI automatically parses amount, category, and date.
-- **Smart Budget & Goals:** Category spending limits and savings targets with proactive alerts before overspending.
-- **Debt Management:** Clean tracking for payables, receivables, and pending dues.
-- **Finako AI Smart Brief:** Real-time cash-flow analysis and habit warnings grounded in transaction history.
-- **Executive PDF Reports:** CFO-style financial health summaries with descriptive analytics and actionable recommendations.
-
-Brand Page: [linkedin.com/company/finako-ai](https://linkedin.com/company/finako-ai) · Product: [finako.me](https://finako.me)
+I design and build grounded multi-agent AI platforms, Indonesian UU PDP governance proxies, and full-stack operational SaaS engineered for real commercial workflows.
 
 ---
 
@@ -48,14 +32,14 @@ flowchart TB
     GW -.-> DB
 ```
 
-| Application | Version | Architecture & Core Capabilities | Outputs | Tests |
+| Application | Version | Architecture & Core Capabilities | Live Hub / Repo | Tests |
 | :--- | :---: | :--- | :--- | :---: |
-| [**RFP Architect**](https://github.com/KillerGenX/enterprise-rfp-architect) | `v6.0` | Multi-document RFP/KAK/TOR shredder, interactive AI strategy discussion, Hybrid RAG + Pinned Memory, BoQ & margin guardrail builder | Editable `.pptx`, `.pdf`, `.xlsx` proposals | `8/8` |
-| [**AccountPilot**](https://github.com/KillerGenX/autonomous-account-strategy-agent) | `v4.5` | LangGraph self-critique multi-agent planner (KYC, MEDDPICC, Red-Team review, 90-day roadmap), commercial deal builder & automation | Account Plan `.pdf`, Pitch Deck `.pptx`, `.ics` | `11/11` |
-| [**DeckArchitect**](https://github.com/KillerGenX/enterprise-data-to-deck) | `v3.0` | Universal data-to-presentation engine with DuckDB SQL zero-hallucination analytics, 17 consulting layouts, 10 themes, Corporate `.pptx` Master DNA clone & 1-click QBR refresh | Dual-mode (Client-Safe / Internal) `.pptx`, 16:9 `.pdf`, `.html` | `15/15` |
-| [**Enterprise AI Gateway**](https://github.com/KillerGenX/enterprise-ai-gateway) | `v1.0` | OpenAI-compatible reverse proxy (`/v1/chat/completions`), Indonesian **UU PDP (Law No. 27/2022)** 7-entity PII firewall & prompt-injection guard, virtual keys (`egw_live_...`), smart routing + failover + cache & Rupiah FinOps | Immutable ledger, Compliance `.pdf`, formula-safe `.csv` | `4/4` |
+| **RFP Architect** | `v6.0` | Multi-document RFP/KAK/TOR shredder, interactive AI strategy discussion, Hybrid RAG + Pinned Memory, BoQ & margin guardrails, `.pptx`/`.pdf`/`.xlsx` | [rfp.finako.me](https://rfp.finako.me) · [Repo](https://github.com/KillerGenX/enterprise-rfp-architect) | `8/8` |
+| **AccountPilot** | `v4.5` | LangGraph self-critique multi-agent planner (KYC, MEDDPICC, Red-Team review, 90-day roadmap), deal builder, `.pdf`/`.pptx`/`.ics` | [account.finako.me](https://account.finako.me) · [Repo](https://github.com/KillerGenX/autonomous-account-strategy-agent) | `11/11` |
+| **DeckArchitect** | `v3.0` | Universal data-to-deck engine with DuckDB SQL zero-hallucination analytics, 17 consulting layouts, 10 themes, Master DNA clone, Dual-Mode `.pptx`/`.pdf`/`.html` | [deck.finako.me](https://deck.finako.me) · [Repo](https://github.com/KillerGenX/enterprise-data-to-deck) | `15/15` |
+| **Enterprise AI Gateway** | `v1.0` | OpenAI-compatible reverse proxy (`/v1/chat/completions`), **UU PDP (Law No. 27/2022)** 7-entity PII firewall & injection guard, virtual keys, smart routing, failover, Rupiah FinOps | [gateway.finako.me](https://gateway.finako.me) · [Repo](https://github.com/KillerGenX/enterprise-ai-gateway) | `4/4` |
 
-**38 / 38 automated backend tests passing** across the four repositories.
+**38 / 38 automated backend tests passing** across the four repositories. Interactive showcase & browser simulators: [**finako.me**](https://finako.me) ([`finako-web`](https://github.com/KillerGenX/finako-web)).
 
 ---
 
@@ -72,6 +56,14 @@ A mobile-first **multi-branch consignment POS & Owner BI platform** built for a 
 
 ---
 
+## Credentials & Recognition
+
+- **9+ Years Experience:** B2B Enterprise Solutions, Cloud, Network, IoT & IT Security
+- **Program:** Google for Startups Cloud Program — Google Cloud (2025)
+- **Certifications:** IBM Enterprise Design Thinking Practitioner · ISC2 Candidate · Fortinet Certified Associate Cybersecurity · Google IT Support Professional · Hacktiv8 AI API Integration
+
+---
+
 ## Engineering Principles
 
 - **Deterministic Math & Grounded RAG:** Financial totals, margins, DuckDB SQL aggregations, and consignment settlements are calculated deterministically — never guessed by an LLM.
@@ -85,7 +77,7 @@ A mobile-first **multi-branch consignment POS & Owner BI platform** built for a 
 
 | Layer | Technologies |
 | :--- | :--- |
-| **AI & Data Engineering** | Python, LangGraph, DuckDB, Google Vertex AI, Google Gemini, OpenAI-Compatible APIs, Hybrid RAG / CAG, ReportLab, `python-pptx` |
+| **AI & Data Engineering** | Python, LangGraph, DuckDB, Google Vertex AI, Google Gemini, OpenAI-Compatible APIs, Hybrid RAG, ReportLab, `python-pptx` |
 | **Backend & APIs** | FastAPI, Pydantic, httpx, OpenAI-Compatible Reverse Proxy, SSE Streaming, `pytest` |
-| **Frontend & Visualization** | Next.js 15 (App Router), React 19, TypeScript (strict), Tailwind CSS, Framer Motion, Recharts, ExcelJS |
-| **Cloud, Database & Security** | Google Cloud, Supabase (PostgreSQL, Auth, Storage, RLS), `pgcrypto`, Fernet AES-256, SQLite WAL, Vercel |
+| **Frontend & Visualization** | Next.js 15 (App Router), React 19, TypeScript (strict), Tailwind CSS v4, Framer Motion, Recharts, ExcelJS |
+| **Cloud, Database & Security** | Cloudflare Pages, Hugging Face Spaces, Google Cloud, Vercel, Supabase (PostgreSQL, Auth, Storage, RLS), `pgcrypto`, Fernet AES-256, SQLite WAL |
