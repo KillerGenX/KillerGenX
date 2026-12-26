@@ -1,8 +1,24 @@
 # Teguh Prasetyo
 
-**Enterprise Solution Architect & Applied AI Systems Builder**
+**Founder, [Finako AI](https://finako.me) · Enterprise Solution Architect & Applied AI Systems Builder**
 
-I design and build grounded multi-agent AI platforms, UU PDP governance proxies, and full-stack operational SaaS systems engineered for real commercial workflows.
+[Finako AI (`finako.me`)](https://finako.me) · [LinkedIn — Finako AI](https://linkedin.com/company/finako-ai) · [Live POS Demo](https://sarapan-kilat-pos.vercel.app)
+
+I design and build grounded multi-agent AI platforms, UU PDP governance proxies, and full-stack operational & financial SaaS engineered for real commercial workflows.
+
+---
+
+## Flagship Product Brand — [Finako AI](https://finako.me)
+
+An AI-powered personal financial advisor and smart budgeting platform built with a **Hybrid RAG & CAG architecture** on **Google Vertex AI, Next.js, Supabase, and Google Cloud** — designed so managing money feels as natural as sending a message.
+
+- **Voice-to-Transaction Extraction:** Hold to speak expenses naturally; Google Vertex AI automatically parses amount, category, and date.
+- **Smart Budget & Goals:** Category spending limits and savings targets with proactive alerts before overspending.
+- **Debt Management:** Clean tracking for payables, receivables, and pending dues.
+- **Finako AI Smart Brief:** Real-time cash-flow analysis and habit warnings grounded in transaction history.
+- **Executive PDF Reports:** CFO-style financial health summaries with descriptive analytics and actionable recommendations.
+
+Website: [finako.me](https://finako.me) · Company Page: [linkedin.com/company/finako-ai](https://linkedin.com/company/finako-ai)
 
 ---
 
@@ -67,7 +83,7 @@ A mobile-first **multi-branch consignment POS & Owner BI platform** built for a 
 
 | Layer | Technologies |
 | :--- | :--- |
-| **AI & Data Engineering** | Python, LangGraph, DuckDB, Vertex AI, Google Gemini, OpenAI-Compatible APIs, Hybrid RAG, ReportLab, `python-pptx` |
+| **AI & Data Engineering** | Python, LangGraph, DuckDB, Google Vertex AI, Google Gemini, OpenAI-Compatible APIs, Hybrid RAG / CAG, ReportLab, `python-pptx` |
 | **Backend & APIs** | FastAPI, Pydantic, httpx, OpenAI-Compatible Reverse Proxy, SSE Streaming, `pytest` |
 | **Frontend & Visualization** | Next.js 15 (App Router), React 19, TypeScript (strict), Tailwind CSS, Framer Motion, Recharts, ExcelJS |
-| **Database, Security & Deployment** | Supabase (PostgreSQL, Auth, Storage, RLS), `pgcrypto`, Fernet AES-256, SQLite WAL, Vercel |
+| **Cloud, Database & Security** | Google Cloud, Supabase (PostgreSQL, Auth, Storage, RLS), `pgcrypto`, Fernet AES-256, SQLite WAL, Vercel |
