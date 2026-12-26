@@ -1,16 +1,18 @@
 # Teguh Prasetyo
 
-**Founder, [Finako AI](https://finako.me) · Enterprise Solution Architect & Applied AI Systems Builder**
+**Founder, [Finako](https://linkedin.com/company/finako-ai) · Enterprise Solution Architect & Applied AI Systems Builder**
 
-[Finako AI (`finako.me`)](https://finako.me) · [LinkedIn — Finako AI](https://linkedin.com/company/finako-ai) · [Live POS Demo](https://sarapan-kilat-pos.vercel.app)
+[Finako (LinkedIn)](https://linkedin.com/company/finako-ai) · [Finako AI (`finako.me`)](https://finako.me) · [Live POS Demo](https://sarapan-kilat-pos.vercel.app)
 
 I design and build grounded multi-agent AI platforms, UU PDP governance proxies, and full-stack operational & financial SaaS engineered for real commercial workflows.
 
 ---
 
-## Flagship Product Brand — [Finako AI](https://finako.me)
+## Finako — Flagship Product: [Finako AI](https://finako.me)
 
-An AI-powered personal financial advisor and smart budgeting platform built with a **Hybrid RAG & CAG architecture** on **Google Vertex AI, Next.js, Supabase, and Google Cloud** — designed so managing money feels as natural as sending a message.
+**Finako** is the independent applied-AI & SaaS venture behind **Finako AI** (`finako.me`), operational SaaS products, and enterprise AI systems.
+
+**Finako AI** is an AI-powered personal financial advisor and smart budgeting platform built with a **Hybrid RAG & CAG architecture** on **Google Vertex AI, Next.js, Supabase, and Google Cloud** — designed so managing money feels as natural as sending a message.
 
 - **Voice-to-Transaction Extraction:** Hold to speak expenses naturally; Google Vertex AI automatically parses amount, category, and date.
 - **Smart Budget & Goals:** Category spending limits and savings targets with proactive alerts before overspending.
@@ -18,7 +20,7 @@ An AI-powered personal financial advisor and smart budgeting platform built with
 - **Finako AI Smart Brief:** Real-time cash-flow analysis and habit warnings grounded in transaction history.
 - **Executive PDF Reports:** CFO-style financial health summaries with descriptive analytics and actionable recommendations.
 
-Website: [finako.me](https://finako.me) · Company Page: [linkedin.com/company/finako-ai](https://linkedin.com/company/finako-ai)
+Brand Page: [linkedin.com/company/finako-ai](https://linkedin.com/company/finako-ai) · Product: [finako.me](https://finako.me)
 
 ---
 
